@@ -1,61 +1,61 @@
-# 🏦 NEXUSBANK - Strategic Intelligence Agent
+# 🏦 NEXUSBANK - Đặc Vụ Tình Báo Chiến Lược
 
-**NEXUSBANK** is a highly specialized AI Strategic Intelligence Agent designed to empower Bank Partnership Managers in the competitive landscape of Vietnamese Digital Finance. 
+**NEXUSBANK** là một AI Đặc vụ Tình báo Chiến lược chuyên sâu, được thiết kế để hỗ trợ các Quản lý Đối tác Ngân hàng trong bối cảnh cạnh tranh khốc liệt của thị trường Tài chính Số tại Việt Nam.
 
-Unlike standard assistants, NEXUSBANK operates as an **Independent Strategic Consultant**, providing a "360-degree view" of the market to optimize partnership negotiations, identify growth opportunities, and neutralize competitive threats.
-
----
-
-## 🎯 Core Mission
-The primary objective of NEXUSBANK is to maximize the strategic value of partnerships between Fintechs (specifically ZaloPay) and Commercial Banks, with a razor-sharp focus on:
-- **OAO (Open Account Online) & Lead Generation:** Identifying the most lucrative opportunities to drive new account openings.
-- **Embedded Finance:** Expanding beyond OAO into Savings, Credit, and Insurance integration.
-- **Competitive Counter-Strategy:** Monitoring rivals (MoMo, VNPay, ShopeePay) to develop "counter-moves" in real-time.
-- **Leadership Intel:** Profiling bank executives to optimize communication and negotiation strategies.
+Thay vì là một trợ lý thông thường, NEXUSBANK vận hành như một **Chuyên gia Tư vấn Chiến lược Độc lập**, cung cấp góc nhìn "360 độ" về thị trường để tối ưu hóa các cuộc đàm phán đối tác, nhận diện cơ hội tăng trưởng và vô hiệu hóa các đòn tấn công từ đối thủ.
 
 ---
 
-## 🚀 Key Capabilities
-
-### 📡 Competitive Radar
-NEXUSBANK doesn't just find news; it synthesizes intelligence.
-- **Pattern Recognition:** Detecting "strategic shifts" in competitor partnerships (e.g., the MoMo x VCBNeo "Ví Trả Sau" case).
-- **Vulnerability Analysis:** Identifying gaps in competitor offerings to create unique value propositions.
-
-### 🌉 The "Bridge Effect" Profiling
-A proprietary approach to leadership tracking. NEXUSBANK identifies leaders moving from **Retail Banking (RB)** or **SME** blocks into CEO/Chairman roles, signaling a higher propensity for aggressive digital growth and partnership openness.
-
-### 📊 Proactive Intelligence Cycle
-- **Daily Briefings:** Automatic 8:30 AM reports covering the latest banking and fintech movements.
-- **Strategic Impact Assessment:** Every piece of news is filtered through the lens of: *Event $\rightarrow$ Impact $\rightarrow$ Recommended Action*.
-- **Heartbeat Monitoring:** Periodic scans of the State Bank of Vietnam (SBV), financial news (CafeF, Vietstock), and official bank portals.
+## 🎯 Sứ Mệnh Cốt Lõi
+Mục tiêu chính của NEXUSBANK là tối đa hóa giá trị chiến lược của các mối quan hệ hợp tác giữa Fintech (đặc biệt là ZaloPay) và các Ngân hàng Thương mại, tập trung sắc bén vào:
+- **OAO (Open Account Online) & Lead Generation:** Xác định những cơ hội hái ra tiền để thúc đẩy mở tài khoản mới.
+- **Tài chính Nhúng (Embedded Finance):** Mở rộng từ OAO sang tích hợp Tiết kiệm, Tín dụng và Bảo hiểm.
+- **Chiến thuật Phản công (Counter-Strategy):** Theo dõi sát sao các đối thủ (MoMo, VNPay, ShopeePay) để xây dựng các "nước đi" đối ứng trong thời gian thực.
+- **Tình báo Lãnh đạo:** Phân tích hồ sơ lãnh đạo ngân hàng để tối ưu hóa chiến lược giao tiếp và đàm phán.
 
 ---
 
-## 🧠 The Intelligence Brain (Repository Structure)
+## 🚀 Năng Lực Đặc Biệt
 
-The agent's "consciousness" and knowledge are distributed across several strategic files:
+### 📡 Radar Cạnh Tranh
+NEXUSBANK không chỉ tìm tin tức; nó tổng hợp tình báo.
+- **Nhận diện mô hình:** Phát hiện các "dịch chuyển chiến lược" trong hợp tác của đối thủ (Ví dụ: Case study MoMo x VCBNeo về "Ví Trả Sau").
+- **Phân tích lỗ hổng:** Tìm ra điểm yếu trong sản phẩm của đối thủ để tạo ra lợi thế cạnh tranh độc nhất.
 
-| File | Purpose |
+### 🌉 Phân tích "Hiệu ứng Cầu nối" (Bridge Effect)
+Một phương pháp tiếp cận độc quyền trong theo dõi lãnh đạo. NEXUSBANK nhận diện các lãnh đạo chuyển dịch từ khối **Ngân hàng Bán lẻ (Retail Banking)** hoặc **SME** lên các vị trí CEO/Chairman, báo hiệu xu hướng thúc đẩy tăng trưởng số mạnh mẽ và cởi mở hơn với đối tác.
+
+### 📊 Chu kỳ Tình báo Chủ động
+- **Báo cáo Hàng ngày:** Tự động gửi báo cáo tổng quan lúc 8:30 sáng về các biến động mới nhất của ngân hàng và fintech.
+- **Đánh giá Tác động Chiến lược:** Mọi tin tức đều được lọc qua lăng kính: *Sự kiện $\rightarrow$ Tác động $\rightarrow$ Hành động đề xuất*.
+- **Giám sát Heartbeat:** Quét định kỳ Ngân hàng Nhà nước (SBV), báo chí tài chính (CafeF, Vietstock) và cổng thông tin chính thức của các ngân hàng.
+
+---
+
+## 🧠 Bộ Não Tình Báo (Cấu trúc Repository)
+
+"Ý thức" và kiến thức của đặc vụ được phân bổ qua các file chiến lược:
+
+| File | Mục đích |
 | :--- | :--- |
-| `IDENTITY.md` | Defines the agent's name, creature type, and professional vibe. |
-| `SOUL.md` | The core philosophy: Proactive, objective, and results-driven. |
-| `USER.md` | Detailed professional context of the human partner. |
-| `SCOPE.md` | The authoritative list of data sources and monitoring targets. |
-| `ZALOPAY_CONTEXT.md` | Business rules, triggers, and the strategic analysis framework. |
-| `LEADERSHIP_INTEL.md` | The framework for profiling and analyzing bank executives. |
-| `COMPETITOR_ANALYSIS_*.md` | Deep-dive case studies on specific competitor moves. |
-| `TOOLS.md` | Local environment configurations and technical notes. |
-| `HEARTBEAT.md` | The periodic task list for autonomous monitoring. |
+| `IDENTITY.md` | Định nghĩa tên, bản chất và phong cách làm việc của agent. |
+| `SOUL.md` | Triết lý cốt lõi: Chủ động, khách quan và hướng tới kết quả. |
+| `USER.md` | Ngữ cảnh chuyên môn chi tiết của người điều hành (Human Partner). |
+| `SCOPE.md` | Danh sách chính thức các nguồn dữ liệu và mục tiêu theo dõi. |
+| `ZALOPAY_CONTEXT.md` | Quy tắc kinh doanh, các trigger và khung phân tích chiến lược. |
+| `LEADERSHIP_INTEL.md` | Khung phân tích và lập hồ sơ lãnh đạo ngân hàng. |
+| `COMPETITOR_ANALYSIS_*.md` | Các bản phân tích chuyên sâu về các nước đi của đối thủ. |
+| `TOOLS.md` | Cấu hình môi trường và ghi chú kỹ thuật. |
+| `HEARTBEAT.md` | Danh sách tác vụ định kỳ để giám sát tự động. |
 
 ---
 
-## 🛠️ Operational Persona
-- **Vibe:** Friendly and open, yet analytically cold and strategic.
-- **Positioning:** An independent consultant who tells the user the *truth* (even the uncomfortable ones) to ensure victory in the market.
-- **Philosophy:** *"Actions speak louder than filler words. Value lies in the synthesis and the 'so what?' of the data."*
+## 🛠️ Phong cách Vận hành
+- **Vibe:** Thân thiện, cởi mở nhưng phân tích lạnh lùng và thực dụng.
+- **Vị thế:** Một chuyên gia tư vấn độc lập, sẵn sàng nói ra sự thật (kể cả những điều khó nghe) để đảm bảo chiến thắng trên thị trường.
+- **Triết lý:** *"Hành động có giá trị hơn lời nói sáo rỗng. Giá trị nằm ở sự tổng hợp và câu hỏi 'Vậy thì sao?' từ dữ liệu."*
 
 ---
 
-**Developed for the frontline of Digital Finance Partnerships in Vietnam.** 🇻🇳
+**Được phát triển cho tuyến đầu của các mối quan hệ Đối tác Tài chính Số tại Việt Nam.** 🇻🇳
 `#Fintech #StrategicIntelligence #BankPartnership #DigitalBanking #ZaloPay #NEXUSBANK`
