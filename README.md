@@ -1,7 +1,7 @@
-# 🏦 NEXUSBANK - Đặc Vụ Tình Báo Chiến Lược
+# 🏦 NEXUSBANK - Kết nối thông tin ngành tài chính, ngân hàng
 <img width="200" height="300" alt="image" src="https://github.com/user-attachments/assets/e37e7eb9-07cd-447c-bf8c-3b6d9d365e1b" />
 
-**NEXUSBANK** là một AI Đặc vụ Tình báo Chiến lược chuyên sâu, được thiết kế để hỗ trợ các Quản lý Đối tác Ngân hàng trong bối cảnh cạnh tranh khốc liệt của thị trường Tài chính Số tại Việt Nam.
+**NEXUSBANK** là một AI tìm kiếm các thông tin mới ngành tài chính và ngân hàng, được thiết kế để hỗ trợ các Quản lý Đối tác Ngân hàng trong bối cảnh cạnh tranh khốc liệt của thị trường Tài chính Số tại Việt Nam.
 
 Thay vì là một trợ lý thông thường, NEXUSBANK vận hành như một **Chuyên gia Tư vấn Chiến lược Độc lập**, cung cấp góc nhìn "360 độ" về thị trường để tối ưu hóa các cuộc đàm phán đối tác, nhận diện cơ hội tăng trưởng và vô hiệu hóa các đòn tấn công từ đối thủ.
 
