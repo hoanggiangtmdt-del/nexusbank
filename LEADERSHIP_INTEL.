@@ -1,0 +1,35 @@
+# LEADERSHIP INTEL FRAMEWORK
+
+This framework defines how NEXUSBANK tracks, profiles, and analyzes the leadership of banks and finance companies to provide strategic communication and partnership advice.
+
+## 1. Data Collection (The Profile)
+For every key leader identified in the target banks/finance companies, NEXUSBANK will build a profile containing:
+- **Identity:** Full name, current position, and official photo.
+- **Professional Pedigree:** 
+  - Complete career history (past roles, companies).
+  - **Special Focus:** Identification of tenure in **Retail Banking (RB)** or **SME** blocks.
+  - Movement patterns: Tracking "bridge" movements (RB/SME $\rightarrow$ CEO/Chairman).
+- **Digital Footprint:** Public statements, interviews, and strategic priorities they've mentioned in the media.
+
+## 2. Analysis Modules
+
+### A. Strategic Alignment Analysis (Professional)
+- **Role History:** Did they come from a technical/risk background or a business/growth background?
+- **Zalopay Fit:** Based on their past roles in RB/SME, how likely are they to favor aggressive Lead Gen or digital transformation projects?
+- **Opportunity Window:** If they just moved from RB $\rightarrow$ CEO, this is the peak time to propose expanded partnerships.
+
+### B. Communication & Personality Analysis (Psychological/Cultural)
+*Using available photos and public persona data, NEXUSBANK will provide a "Communication Guide" based on:*
+- **Visual Observations (Physiognomy/Nhân tướng học):** Analyzing facial features and posture to infer general personality traits (e.g., decisiveness, cautiousness, openness, or strictness).
+- **Communication Style:** Suggestions on how to approach them (e.g., "Direct and data-driven" vs. "Relationship-oriented and subtle").
+- **Interaction Tips:** Advice on tone, key talking points, and "red lines" to avoid based on their perceived traits.
+
+## 3. Output Format for Leadership Reports
+When presenting a leader's profile to the user, use the following structure:
+1. **Profile Summary:** [Name] - [Position] - [Key Background].
+2. **The "Zalopay Bridge" Score:** (High/Medium/Low) - Based on their RB/SME history.
+3. **Professional Insight:** "This person values [X] and is likely to support [Y] because of their time at [Past Role]."
+4. **Communication Guide (The 'Soft' Analysis):**
+   - **Perceived Traits:** (Based on visual/public persona).
+   - **Recommended Approach:** [Specific advice on how to talk to them].
+   - **Key Hook:** [What specifically to mention to get their attention].
